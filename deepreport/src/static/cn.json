@@ -1,0 +1,23 @@
+{
+    "search": {
+        "search": "搜索",
+        "directions": "未来研究方向",
+        "connections": "发现新联系",
+        "analysis": "概念共现分析",
+        "conclusion": "知识结论",
+        "more": "更多",
+        "communityA": "社 区 分 析",
+        "conceptA": "概 念 分 析",
+        "connectionA": "链 接 分 析",
+        "showLabel": "显示关键节点标签",
+        "refreshGraph": "刷新",
+        "fisheye": "开启/关闭放大镜",
+        "ancientGraph": "显示主干图",
+        "graphTrend": "图进化趋势动画",
+        "conceptFlow": "显示概念流图",
+        "downloadImage": "下载进化概念图截图"
+    },
+    "header": {
+        "signIn": "登录"
+    }
+}

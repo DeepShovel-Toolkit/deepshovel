@@ -1,0 +1,23 @@
+{
+    "search": {
+        "search": "Search",
+        "directions": "Future Research Directions",
+        "connections": "Discover New Connections",
+        "analysis": "Concept Co-occurrence Analysis",
+        "conclusion": "Knowledge Conclusion",
+        "more": "More",
+        "communityA": "Community Analysis",
+        "conceptA": "Concept Analysis",
+        "connectionA": "Connection Analysis",
+        "showLabel": "show labels of key nodes",
+        "refreshGraph": "refresh graph",
+        "fisheye": "open/close fisheye",
+        "ancientGraph": "show ancient graph",
+        "graphTrend": "play network trend",
+        "conceptFlow": "show concept flow",
+        "downloadImage": "download graph image"
+    },
+    "header": {
+        "signIn": "Sign In"
+    }
+}
